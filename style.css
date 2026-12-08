@@ -1,16 +1,18 @@
 body {
-    background-color: #031746;
+    background-color: #4bdfa9;
     color: white;
     text-align: center;
     font-family: Arial, sans-serif;
 }
 
 h2 {
-    text-align : left
+    text-align : center;
+    color :rgb(17, 12, 91)
 }
 
 h3 {
-    text-align : left
+    text-align : center;
+    color :rgb(17, 12, 91)
 }
 
 h4 {
@@ -22,7 +24,7 @@ h5 {
     font-size: 8px;
 }
 p {
-    text-align : left
+    text-align : center
 }
 
 
