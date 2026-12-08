@@ -1,25 +1,104 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ESI'INFO</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESI'INFO – Le journal informatif de l'ESIROI</title>
+  <meta name="description" content="ESI'INFO, le journal informatif de l'ESIROI, fondé en 2026 par des étudiants pour des étudiants.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#article">Aller à l'article</a>
 
-    <img id="logo" src="logo.png" alt="pic_cat" class="time_for_science">
-    <h4>Le journal informatif de l'ESIROI, fondé en 2026 par des étudiants pour des étudiants.</h4>
+  <header class="masthead" id="accueil">
+    <img class="logo" src="logo.png" alt="Logo ESI'INFO">
+    <p class="tagline">Le journal informatif de l'ESIROI, fondé en 2026 par des étudiants pour des étudiants.</p>
+  </header>
 
-    <h2>Nouvel article : Cap vers un métier à l'apparence paisible, par BOUSDIRA Lilia</h2>
-    <h3>Derrière la beauté des bouquets, un danger invisible. Trois scientifiques nous répondent.</h3>
-    <br>
-    <p>Avec la participation de ALAMELE Mélanie, BUISSON DE LARICHAUDY Noa et DOMITILE Angèle</p>
-
-    <div style="max-width:1000px;margin:auto;padding:12px;border:2px solid #c9a24b;border-radius:14px;background:#232733">
-        <video src="ma-video.mp4" controls style="width:100%;display:block;border-radius:8px"></video>
+  <nav class="nav" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#accueil">ESI'INFO</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#article">À la une</a></li>
+        <li><a href="#video">Vidéo</a></li>
+        <li><a href="#contributeurs">Contributeurs</a></li>
+        <li><a href="#annexe">Annexe</a></li>
+      </ul>
     </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </nav>
 
-    <script src="script.js"></script>
+  <main>
+    <article class="article" id="article">
+      <header class="article-head">
+        <p class="badge">Nouvel article</p>
+        <h1>Cap vers un métier à l'apparence paisible</h1>
+        <p class="standfirst">Derrière la beauté des bouquets, un danger invisible. Trois scientifiques nous répondent.</p>
+        <p class="byline">
+          Par <strong>BOUSDIRA Lilia</strong><br>
+          Avec la participation de ALAMELE Mélanie, BUISSON DE LARICHAUDY Noa et DOMITILE Angèle
+        </p>
+      </header>
+
+      <section class="media" id="video" aria-label="Vidéo de l'article">
+        <video controls preload="metadata">
+          <source src="ma-video.mp4" type="video/mp4">
+          Votre navigateur ne peut pas lire cette vidéo.
+          <a href="ma-video.mp4">Télécharger la vidéo</a>.
+        </video>
+      </section>
+    </article>
+
+    <section class="contributors" id="contributeurs">
+      <h2>Contributeurs</h2>
+      <dl>
+        <div>
+          <dt>Rédaction</dt>
+          <dd>BOUSDIRA Lilia</dd>
+        </div>
+        <div>
+          <dt>Participation</dt>
+          <dd>ALAMELE Mélanie<br>BUISSON DE LARICHAUDY Noa<br>DOMITILE Angèle</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="annexe" id="annexe">
+    <div class="annexe-inner">
+      <h2>Annexe</h2>
+      <div class="annexe-grid">
+        <section>
+          <h3>À propos</h3>
+          <p>ESI'INFO est le journal informatif de l'ESIROI, fondé en 2026 par des étudiants pour des étudiants.</p>
+        </section>
+        <section>
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#article">Cap vers un métier à l'apparence paisible</a></li>
+            <li><a href="#video">Vidéo</a></li>
+            <li><a href="#contributeurs">Contributeurs</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Informations</h3>
+          <!-- À COMPLÉTER : adresse de contact, mentions légales, crédits -->
+          <p>Les propos publiés engagent leurs auteurs. Pour toute question sur le journal, rapprochez-vous de la rédaction.</p>
+        </section>
+      </div>
+      <div class="annexe-bottom">
+        <p>© <span id="year">2026</span> ESI'INFO – ESIROI. Tous droits réservés.</p>
+        <a href="#accueil">Retour en haut</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
